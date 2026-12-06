@@ -64,3 +64,10 @@ ADMIN URL: https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY/admin.html
 - Firebase Storage/Realtime Database project billing/usage limits लागू हो सकते हैं।
 - यदि Firebase console में Database या Storage अभी create नहीं है तो पहले setup करें।
 \n\nSTEP 6 – Orders का काम\n1. Realtime Database > Rules में ऊपर दिए पूरे Rules को Publish करें।\n2. ग्राहक Product खोलकर WhatsApp Order या Website Order (Admin Panel) चुन सकता है।\n3. दोनों विकल्पों में order पहले Firebase में सेव होगा। WhatsApp विकल्प उसके बाद WhatsApp चैट खोलेगा।\n4. Admin login करके Orders tab में order देखे और status बदलें।\n5. WhatsApp में हुई बातचीत अपने आप पढ़ी नहीं जा सकती; यहाँ order record और WhatsApp खोलने का विकल्प मिलेगा।\n
+
+STEP 7 – First-order Coupon ke liye Rules (ZARURI)
+1. Firebase Console > Realtime Database > Rules kholein.
+2. ZIP mein di gayi firebase-rules.json ka poora content copy karke wahan paste karein aur Publish karein.
+   (Isme naya "customers" node juda hai. Ye sirf mobile number ka hash (SHA-256) rakhta hai, asli number nahi, taaki pata chale ki customer pehle order de chuka hai ya nahi.)
+3. Admin > Offers tab mein "First-order coupon" se code aur amount set karein.
+4. Rules publish kiye bina coupon "verify nahi ho paya" ka message dikhayega.

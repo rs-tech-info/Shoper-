@@ -1,0 +1,21 @@
+{
+  "rules": {
+    "store": {
+      ".read": true,
+      ".write": "auth != null"
+    },
+    "orders": {
+      ".read": "auth != null",
+      "$orderId": {
+        ".write": "auth != null || (!data.exists() && newData.child('status').val() == 'New' && newData.child('customer').child('name').isString() && newData.child('customer').child('phone').isString())"
+      }
+    },
+    "customers": {
+      "$h": {
+        ".read": true,
+        ".validate": "$h.matches(/^[a-f0-9]{64}$/) && newData.isNumber()",
+        ".write": "auth != null || !data.exists()"
+      }
+    }
+  }
+}

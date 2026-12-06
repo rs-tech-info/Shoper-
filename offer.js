@@ -2,16 +2,30 @@
 export const DEFAULT_OFFER = {
   enabled: true,
   badge: 'YEAR-END SALE',
-  title: 'Guaranteed Gift on Every Order',
+  title: 'Free Original Data Cable',
   gift: '1 Original Data Cable FREE with every Charger',
-  note: 'Limited-time year-end offer. Order today — while stocks last.',
-  cta: 'Shop now & claim your gift',
+  note: 'Buy any charger and get a data cable free. Year-end offer — while stocks last.',
+  cta: 'Shop chargers & claim your gift',
+  keyword: 'charger',
   endAt: '2026-12-31T23:59',
   showTimer: true,
   showBadge: true,
   badgeTop: 'FREE',
   badgeBottom: 'DATA CABLE'
 };
+
+export function giftApplies(o, p) {
+  if (p && p.giftMode === 'no') return false;
+  if (p && p.giftMode === 'yes') return true;
+  const ks = String((o && o.keyword) || '').toLowerCase().split(',').map(x => x.trim()).filter(Boolean);
+  if (!ks.length) return true;
+  const hay = ((p && p.name) || '') .toLowerCase() + ' ' + ((p && p.category) || '').toLowerCase();
+  return ks.some(k => hay.includes(k));
+}
+
+export function giftOffer(o, p) {
+  return p && p.giftText ? Object.assign({}, o, { gift: p.giftText }) : o;
+}
 
 export function getOffer(settings) {
   return Object.assign({}, DEFAULT_OFFER, (settings && settings.offer) || {});
@@ -82,7 +96,7 @@ export function buildOffer(o, onExpire) {
   }
 
   const cta = el('a', 'offer-cta', (o.cta || 'Shop now') + ' ↗');
-  cta.href = 'shop.html';
+  cta.href = o.keyword ? 'shop.html?q=' + encodeURIComponent(String(o.keyword).split(',')[0].trim()) : 'shop.html';
   card.append(cta);
   return card;
 }

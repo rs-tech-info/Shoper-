@@ -88,3 +88,13 @@ footer{grid-template-columns:1fr 1fr}}
 .thanks-box h2{margin:0;font-family:inherit}.thanks-box p{margin:0;color:#555;font-size:14px;line-height:1.6}
 .thanks-ic{width:64px;height:64px;border-radius:50%;background:#388e3c;color:#fff;font-size:34px;display:grid;place-items:center;margin:0 auto}
 .wa-btn{background:#25d366;color:#fff;border-radius:2px}.thanks-count{color:#878787}
+
+/* Floating WhatsApp order button */
+.wa-float{position:fixed;right:16px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:15;display:flex;align-items:center;gap:0;height:58px;min-width:58px;justify-content:center;background:#25d366;color:#fff;border-radius:30px;box-shadow:0 8px 22px rgba(0,0,0,.28);text-decoration:none;transition:transform .15s,padding .25s}
+.wa-float:active{transform:scale(.95)}
+.wa-float svg{flex:0 0 auto}
+.wa-float:before{content:"";position:absolute;inset:0;border-radius:inherit;background:#25d366;z-index:-1;animation:waPulse 2.2s infinite}
+.wa-label{display:none;font-weight:700;font-size:14px;margin:0 8px 0 10px;white-space:nowrap}
+@media(min-width:700px){.wa-float{padding:0 8px}.wa-label{display:inline}}
+@keyframes waPulse{0%{transform:scale(1);opacity:.55}70%,100%{transform:scale(1.45);opacity:0}}
+@media(prefers-reduced-motion:reduce){.wa-float:before{animation:none}}

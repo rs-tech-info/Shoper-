@@ -1,0 +1,21 @@
+{
+  "categories": [
+    "Electronics"
+  ],
+  "products": [
+    {
+      "id": "led-bulb-9w-pack8",
+      "name": "9W LED Bulb – Pack of 8 (1 Year Warranty)",
+      "category": "Electronics",
+      "price": 450,
+      "tag": "COMBO OFFER",
+      "description": "Set of 8 energy-saving 9W LED bulbs for your home, shop or office. Bright, even light with low power consumption, backed by a 1 Year Warranty. Just ₹450 for the full set — about ₹56 per bulb.",
+      "images": [
+        "Img/led-bulb-9w-1.jpg",
+        "Img/led-bulb-9w-2.jpg",
+        "Img/led-bulb-9w-3.jpg",
+        "Img/led-bulb-9w-4.jpg"
+      ]
+    }
+  ]
+}
