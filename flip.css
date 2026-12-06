@@ -52,3 +52,4 @@ body{background:#f1f3f6;font-family:Roboto,'Segoe UI',Arial,sans-serif}
 footer{background:#172337}footer p,footer span,footer a,footer small{color:#adb5c4}
 footer b{color:#878787;text-transform:uppercase;font-size:11px}footer small{border-color:#2d3a52}
 @media(max-width:700px){.header{height:auto;flex-wrap:wrap;padding:8px 3%;gap:8px}.header nav{display:flex!important;gap:12px}.hsearch{order:5;flex:1 0 100%;max-width:none}.hero{padding:22px 18px}.hero-visual{height:200px}.rail-row .product-card{flex-basis:160px}}
+.header .logo img{max-height:40px;max-width:150px;object-fit:contain}
