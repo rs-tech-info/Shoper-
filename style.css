@@ -2,3 +2,5 @@
 /* Customer order management */
 .admin-count{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;margin-left:6px;padding:0 6px;border-radius:20px;background:#315cf5;color:#fff;font-size:11px}
 .order-card{margin:12px 0;padding:18px}.order-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}.order-head h3{margin:0}.order-head small,.order-method{color:#687386;font-size:12px}.order-controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px}.order-controls select{max-width:180px;padding:9px;border:1px solid #d7dce5;border-radius:8px;background:#fff}.order-card p{margin:8px 0;color:#515b6b}.order-card> b{display:block;margin-top:8px}
+
+[hidden]{display:none!important}
