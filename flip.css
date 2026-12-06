@@ -53,3 +53,32 @@ footer{background:#172337}footer p,footer span,footer a,footer small{color:#adb5
 footer b{color:#878787;text-transform:uppercase;font-size:11px}footer small{border-color:#2d3a52}
 @media(max-width:700px){.header{height:auto;flex-wrap:wrap;padding:8px 3%;gap:8px}.header nav{display:flex!important;gap:12px}.hsearch{order:5;flex:1 0 100%;max-width:none}.hero{padding:22px 18px}.hero-visual{height:200px}.rail-row .product-card{flex-basis:160px}}
 .header .logo img{max-height:40px;max-width:150px;object-fit:contain}
+
+/* ---- Polish: images, responsive, accessibility ---- */
+img{max-width:100%}body{overflow-x:hidden;-webkit-font-smoothing:antialiased}
+:focus-visible{outline:2px solid #2874f0;outline-offset:2px}
+input,select,textarea{font-size:16px}
+.button{min-height:44px}
+.product-card{display:flex;flex-direction:column}.product-info{flex:1}
+.product-image{height:auto;aspect-ratio:1/1;border-radius:2px}
+.product-image img{padding:8px}
+.image-placeholder{width:100%;height:100%;display:grid;place-items:center;font-size:42px;color:#c5cbd6;background:#f3f3f1}
+.dialog-main{height:auto;aspect-ratio:1/1;max-height:52vh;object-fit:contain}
+.thumb{border:1px solid #e0e0e0;border-radius:2px;background:#fff;padding:2px}.thumb:hover{border-color:#2874f0}
+.rail-row{scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}.rail-row .product-card{scroll-snap-align:start}
+body:not(.loaded) #featuredProducts:empty,body:not(.loaded) #allProducts:empty{min-height:260px;background:linear-gradient(90deg,#f3f3f3 25%,#e8e8e8 37%,#f3f3f3 63%);background-size:400% 100%;animation:shimmer 1.4s infinite}
+@keyframes shimmer{0%{background-position:100% 0}100%{background-position:0 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(min-width:1400px){.product-grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}}
+@media(max-width:1000px){.hero{grid-template-columns:1fr}.hero-visual{height:auto;padding:16px 0}}
+@media(max-width:700px){
+.product-grid{grid-template-columns:repeat(2,1fr)}.product-card{padding:10px}
+.section-title,.rail-head{padding:12px 14px}.section-title h2,.rail-head h2{font-size:18px}
+.text-link,.rail-btn{padding:8px 12px;font-size:12px}
+.product-overlay{padding:0;align-items:end}
+.product-dialog{width:100%;max-height:94vh;border-radius:14px 14px 0 0;grid-template-columns:1fr}
+.dialog-gallery{padding:14px}.dialog-details{padding:18px}
+.shop-toolbar{display:block}.filter-chips{flex-wrap:nowrap;overflow-x:auto;margin-bottom:10px;padding-bottom:4px}.filter-chip{white-space:nowrap}
+.search-input{width:100%;min-width:0}
+.promo{grid-template-columns:1fr;padding:22px 18px}
+footer{grid-template-columns:1fr 1fr}}
