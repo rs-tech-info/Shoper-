@@ -1,20 +1,26 @@
 {
   "rules": {
+    "admins": {
+      "$uid": {
+        ".read": "auth != null && auth.uid == $uid",
+        ".write": false
+      }
+    },
     "store": {
       ".read": true,
-      ".write": "auth != null"
+      ".write": "auth != null && root.child('admins').child(auth.uid).val() == true"
     },
     "orders": {
-      ".read": "auth != null",
+      ".read": "auth != null && root.child('admins').child(auth.uid).val() == true",
       "$orderId": {
-        ".write": "auth != null || (!data.exists() && newData.child('status').val() == 'New' && newData.child('customer').child('name').isString() && newData.child('customer').child('phone').isString())"
+        ".write": "(auth != null && root.child('admins').child(auth.uid).val() == true) || (!data.exists() && newData.child('status').val() == 'New' && newData.child('customer').child('name').isString() && newData.child('customer').child('phone').isString())"
       }
     },
     "customers": {
       "$h": {
         ".read": true,
         ".validate": "$h.matches(/^[a-f0-9]{64}$/) && newData.isNumber()",
-        ".write": "auth != null || !data.exists()"
+        ".write": "auth != null && root.child('admins').child(auth.uid).val() == true || !data.exists()"
       }
     }
   }

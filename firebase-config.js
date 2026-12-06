@@ -1,4 +1,4 @@
-// SHOPER Firebase connection. This is the public web-app config; secure access with Firebase Rules.
+// Vikaa Store Firebase connection. This is the public web-app config; secure access with Firebase Rules.
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js';
 import { getDatabase } from 'https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js';
 import { getAuth } from 'https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js';

@@ -1,4 +1,4 @@
-SHOPER – PROFESSIONAL MULTI-PAGE STORE (FIREBASE LIVE ADMIN)
+Vikaa Store – PROFESSIONAL MULTI-PAGE STORE (FIREBASE LIVE ADMIN)
 ============================================================
 
 यह संस्करण GitHub Pages/Hostinger static hosting पर चलता है और live store data Firebase से पढ़ता है।

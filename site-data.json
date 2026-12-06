@@ -1,6 +1,6 @@
 {
   "settings": {
-    "storeName": "SHOPER",
+    "storeName": "Vikaa Store",
     "tagline": "Discover products you'll love.",
     "logoText": "S",
     "logoImage": "",
@@ -17,9 +17,9 @@
     "showFooter": false,
     "showServices": false,
     "showContactNav": true,
-    "announcement": "WELCOME TO SHOPER \u2014 NEW FINDS, EVERY WEEK",
+    "announcement": "WELCOME TO Vikaa Store \u2014 NEW FINDS, EVERY WEEK",
     "primaryColor": "#315cf5",
-    "aboutText": "SHOPER brings together useful, stylish and value-focused finds in one easy place."
+    "aboutText": "Vikaa Store brings together useful, stylish and value-focused finds in one easy place."
   },
   "categories": [
     "All",

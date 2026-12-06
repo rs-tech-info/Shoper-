@@ -1,4 +1,4 @@
-/* SHOPER hero offer */
+/* Vikaa Store hero offer */
 .offer-slot{margin:16px 0 4px;max-width:500px}
 .offer-card{position:relative;background:#fff;color:#172033;border-radius:14px;padding:15px 15px 14px 19px;box-shadow:0 14px 34px rgba(10,30,90,.28);overflow:hidden;animation:offerIn .6s ease both;text-align:left}
 .offer-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(#fb641b,#ffb300)}

@@ -1,4 +1,4 @@
-// SHOPER – Hero Offer (shared by storefront + admin preview)
+// Vikaa Store – Hero Offer (shared by storefront + admin preview)
 export const DEFAULT_OFFER = {
   enabled: true,
   badge: 'YEAR-END SALE',
