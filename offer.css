@@ -1,0 +1,31 @@
+/* SHOPER hero offer */
+.offer-slot{margin:16px 0 4px;max-width:500px}
+.offer-card{position:relative;background:#fff;color:#172033;border-radius:14px;padding:15px 15px 14px 19px;box-shadow:0 14px 34px rgba(10,30,90,.28);overflow:hidden;animation:offerIn .6s ease both;text-align:left}
+.offer-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(#fb641b,#ffb300)}
+.offer-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:11px}
+.offer-pill{background:#e53935;color:#fff;font-size:10px;font-weight:800;letter-spacing:1.4px;padding:5px 11px;border-radius:30px;animation:offerPulse 2s infinite}
+.offer-limited{font-size:11px;color:#778092;font-weight:700}
+.offer-body{display:flex;gap:12px;align-items:center}
+.offer-ico{flex:0 0 auto;width:50px;height:50px;border-radius:12px;background:linear-gradient(135deg,#fff3e0,#ffe0b2);display:grid;place-items:center;font-size:27px}
+.offer-title{margin:0;font-size:16px;font-weight:800;line-height:1.25;color:#172033}
+.offer-gift{margin:5px 0 0;font-size:14px;font-weight:700;color:#0f8a3b;line-height:1.35}
+.offer-note{margin:10px 0 0;font-size:12px;color:#6b7385;line-height:1.55}
+.offer-timer{display:flex;gap:6px;margin-top:12px;align-items:center;flex-wrap:wrap}
+.offer-timer .lbl{font-size:11px;font-weight:800;color:#e53935;margin-right:2px}
+.offer-timer div{min-width:42px;background:#172033;color:#fff;border-radius:8px;padding:5px 4px;text-align:center}
+.offer-timer b{display:block;font-size:16px;font-variant-numeric:tabular-nums;line-height:1.15}
+.offer-timer small{font-size:8px;letter-spacing:1px;opacity:.7}
+.offer-cta{display:flex;margin-top:13px;justify-content:center;align-items:center;background:#fb641b;color:#fff;font-weight:800;font-size:13px;padding:13px 16px;border-radius:8px;transition:transform .15s}
+.offer-cta:active{transform:scale(.98)}
+.offer-badge{position:absolute;top:-18px;right:-14px;width:84px;height:84px;border-radius:50%;background:linear-gradient(135deg,#ff512f,#fb641b);color:#fff;display:grid;place-content:center;text-align:center;font-weight:800;line-height:1.15;box-shadow:0 8px 20px rgba(251,100,27,.45);border:3px dashed rgba(255,255,255,.75);animation:offerFloat 3s ease-in-out infinite;z-index:2;pointer-events:none}
+.offer-badge b{font-size:19px;display:block}.offer-badge span{font-size:8px;letter-spacing:.5px;display:block}
+.offer-strip{display:flex;gap:8px;align-items:center;background:#e8f7ee;color:#0f6b31;border:1px dashed #5cc487;border-radius:8px;padding:10px 12px;font-size:12px;font-weight:700;margin:10px 0;line-height:1.4}
+.offer-preview-wrap{background:linear-gradient(100deg,#2874f0,#5b9bff 60%,#ffe500);padding:22px 16px;border-radius:6px;margin:14px 0}
+.offer-preview-wrap .offer-slot{margin:0 auto}
+.offer-preview-badge{position:relative;height:0}
+.order-gift{display:inline-block;background:#e8f7ee;color:#0f6b31;font-size:11px;font-weight:700;padding:5px 9px;border-radius:6px;margin:4px 0}
+@keyframes offerIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes offerPulse{0%,100%{box-shadow:0 0 0 0 rgba(229,57,53,.5)}50%{box-shadow:0 0 0 7px rgba(229,57,53,0)}}
+@keyframes offerFloat{0%,100%{transform:rotate(12deg) translateY(0)}50%{transform:rotate(12deg) translateY(-5px)}}
+@media(prefers-reduced-motion:reduce){.offer-card,.offer-pill,.offer-badge{animation:none}}
+@media(max-width:560px){.offer-slot{max-width:none}.offer-badge{width:70px;height:70px;right:-8px;top:-14px}.offer-badge b{font-size:16px}.offer-title{font-size:15px}}
